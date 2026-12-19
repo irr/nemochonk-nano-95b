@@ -1,0 +1,19 @@
+# Downloaded model weights (large files) and Hugging Face download metadata
+/models/
+*.safetensors
+
+# Logs and local runtime state
+/logs/
+*.log
+/.cache/
+/.qwen38-spark-engine/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / OS files
+.DS_Store
+*.swp
