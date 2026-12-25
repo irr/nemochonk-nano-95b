@@ -1,5 +1,7 @@
 # NemoChonk-Nano-95B-A7B on TandemEngine v0.23.1
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-blue.svg)](LICENSE)
+
 `run.sh` downloads and serves Mistral's **NemoChonk-Nano-95B-A7B** with
 [TandemEngine](https://github.com/TandemLLM/TandemEngine) `v0.23.1` using only the
 best-quality recipe, **`nemochonk-exl3-h2-mxfp4`**:
@@ -148,7 +150,11 @@ branch adds it).
   `reasoning_format: tags`; send `reasoning_format: reasoning_content` (or omit it,
   since `run.sh` sets the server default to `reasoning_content`).
 
-## Licenses
+## Third-Party Licenses
 
 - Model weights: Apache-2.0 (see the Hugging Face repositories above).
 - TandemEngine: AGPL-3.0-only or a commercial license from the TandemLLM copyright holder.
+
+## License
+
+Released under the **MIT + NO CLAUDE License (`MITNC-1.0`, `LicenseRef-MITNC-1.0`)** — see [`LICENSE`](LICENSE). Permissive MIT-style rights (use, copy, modify, merge, publish, distribute, sublicense, and/or sell, including commercial and research use) are granted to everyone except Excluded Parties as defined in Section 2 of [`LICENSE`](LICENSE).
